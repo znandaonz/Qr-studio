@@ -1,0 +1,6 @@
+{
+  "name": "QR Studio",
+  "description": "Generate crisp, downloadable PNG QR codes for URLs, text, and contact details with instant validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
