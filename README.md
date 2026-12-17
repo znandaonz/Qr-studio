@@ -50,3 +50,4 @@ Then open **http://127.0.0.1:5000** in your browser.
 - `POST /api/generate` — Validates input and returns a base64 PNG QR code + metadata
 - `POST /api/download` — Validates input and streams a downloadable `qrcode.png` file
 - `GET /api/health` — Returns `{ "status": "ok" }`
+# Refresh GitHub language statistics
